@@ -1,0 +1,62 @@
+[
+  {
+    "id": "algora",
+    "name": "Algora bounties",
+    "url": "https://algora.io/"
+  },
+  {
+    "id": "opire",
+    "name": "Opire rewards",
+    "url": "https://opire.dev/home"
+  },
+  {
+    "id": "stealmybitcoin",
+    "name": "Steal My Bitcoin challenge",
+    "url": "https://stealmybitcoin.com/"
+  },
+  {
+    "id": "pinkwallet",
+    "name": "PinkWallet overspend challenge",
+    "url": "https://github.com/Pink-Agentic-Payments/overspend-challenge"
+  },
+  {
+    "id": "hackenproof",
+    "name": "HackenProof programmes",
+    "url": "https://hackenproof.com/programs"
+  },
+  {
+    "id": "hackerone",
+    "name": "HackerOne programmes",
+    "url": "https://hackerone.com/opportunities/all/search"
+  },
+  {
+    "id": "immunefi",
+    "name": "Immunefi bug bounties",
+    "url": "https://immunefi.com/bug-bounty/"
+  },
+  {
+    "id": "code4rena",
+    "name": "Code4rena audits",
+    "url": "https://code4rena.com/audits"
+  },
+  {
+    "id": "cantina",
+    "name": "Cantina competitions",
+    "url": "https://cantina.xyz/competitions"
+  },
+  {
+    "id": "huntr",
+    "name": "huntr bounties",
+    "url": "https://huntr.com/bounties"
+  },
+  {
+    "id": "replit-bounties",
+    "name": "Replit bounties",
+    "url": "https://replit.com/bounties"
+  },
+  {
+    "id": "gitcoin",
+    "name": "Gitcoin grants",
+    "url": "https://www.gitcoin.co/"
+  }
+]
