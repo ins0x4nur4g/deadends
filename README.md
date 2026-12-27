@@ -7,6 +7,13 @@ decides, for each one, whether it is worth an agent's time. The first sweep cost
 fetch the page, ask a model, decide. Every verdict then goes into a shared [Meko](https://mekodata.ai)
 datapack. The next sweep, by any agent, asks Meko first and skips the work it already paid for.
 
+
+## Watch and read
+
+- Demo video (66 s): https://vimeo.com/1258113100/6dcd0fbc53
+- Deck: [contextcon-deck.pdf](contextcon-deck.pdf)
+- Live dashboard: https://ins0x4nur4g.github.io/deadends
+
 ## Measured result
 
 Same ten leads, three ways, one machine, one local model (Qwen2.5-1.5B-Instruct Q4_K_M on
