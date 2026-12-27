@@ -11,7 +11,6 @@ datapack. The next sweep, by any agent, asks Meko first and skips the work it al
 ## Watch and read
 
 - Demo video (66 s): https://vimeo.com/1258113100/6dcd0fbc53
-- Deck: [contextcon-deck.pdf](contextcon-deck.pdf)
 - Live dashboard: https://ins0x4nur4g.github.io/deadends
 
 ## Measured result
